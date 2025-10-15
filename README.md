@@ -27,7 +27,7 @@ A professional **Model Context Protocol (MCP) server** for forensic analysis of 
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/recycle-bin-forensics-mcp.git
+git clone https://github.com/SaravanaGuhan/recycle-bin-forensics-mcp.git
 cd recycle-bin-forensics-mcp
 ```
 
@@ -170,8 +170,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/recycle-bin-forensics-mcp/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/recycle-bin-forensics-mcp/discussions)
+- **Issues**: [GitHub Issues](https://github.com/SaravanaGuhan/recycle-bin-forensics-mcp/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/SaravanaGuhan/recycle-bin-forensics-mcp/discussions)
 - **Documentation**: See [PROJECT_SUMMARY.md](PROJECT_SUMMARY.md) for detailed technical information
 
 ---

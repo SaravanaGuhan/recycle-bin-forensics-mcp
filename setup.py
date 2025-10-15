@@ -19,7 +19,7 @@ setup(
     description="A Model Context Protocol server for Windows Recycle Bin forensic analysis",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/recycle-bin-forensics-mcp",
+    url="https://github.com/SaravanaGuhan/recycle-bin-forensics-mcp",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 4 - Beta",
