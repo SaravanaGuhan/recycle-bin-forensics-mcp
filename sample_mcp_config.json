@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "recycle-bin-forensics": {
+      "command": "python",
+      "args": [
+        "path/to/recycle_bin_server.py"
+      ],
+      "env": {
+        "PYTHONPATH": "path/to/recycle-bin-forensics-mcp"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "list_recycled_items",
+        "get_item_details",
+        "search_recycled_files",
+        "analyze_timeline",
+        "export_forensic_report"
+      ]
+    }
+  }
+}

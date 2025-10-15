@@ -1,0 +1,7 @@
+include README.md
+include requirements.txt
+include PROJECT_SUMMARY.md
+include QUICK_START_GUIDE.md
+recursive-include . *.py
+recursive-include . *.md
+recursive-include . *.txt
